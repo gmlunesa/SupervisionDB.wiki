@@ -4,4 +4,4 @@ The features are rather simple, but it works well. I am planning to put more fun
 
 ###Links:
 
-- [Overview](/)
+- [Overview](https://github.com/gmlunesa/SupervisionDB/wiki/Overview)
